@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Forms.GameForm.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Forms.HowToPlayForm.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Forms.LoseForm.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Forms.StartupForm.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Forms.WinForm.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.Properties.Resources.resources
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\bin\Debug\GlitchMazeExe.exe.config
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\bin\Debug\GlitchMazeExe.exe
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\bin\Debug\GlitchMazeExe.pdb
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.exe
+C:\Users\HP\source\repos\GlitchMazeExe\GlitchMazeExe\obj\Debug\GlitchMazeExe.pdb
